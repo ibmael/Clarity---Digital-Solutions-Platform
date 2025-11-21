@@ -1,0 +1,112 @@
+GLOBAL
+a{
+  color: inherit;
+}
+body{
+  font-family: "Inter", sans-serif;
+}
+:root{
+  --primary-color: #ea580c;
+}
+
+.text-orange{
+  color: var(--primary-color);
+}
+
+.bg-orange{
+    background-color: var(--primary-color);
+}
+
+.bg-light-orange{
+    background-color: #fbede7;
+}
+
+/* end global */
+/* navbar & mega menu */
+
+.megamenu {
+  position: static;
+}
+
+.megamenu > .dropdown-menu {
+  width: 80%;
+  box-shadow: 0 0.5rem 1.5625rem rgba(0, 0, 0, 0.1);
+}
+
+/* padding + spacing */
+.megamenu .dropdown-menu .p-4 {
+  padding: 44.8px !important;
+}
+
+/* .navbar-nav .nav-link {
+  padding-right: 16px !important;
+  padding-left: 16px !important;
+} */
+
+
+
+/* good header style */
+.megamenu h6 {
+  font-size: 14px;
+  color: var(--primary-color);
+}
+.nav-link:focus, .nav-link:hover{
+  color: var(--primary-color);
+}
+
+
+.navbar.custom-nav .navbar-nav .nav-link {
+  color: #374151 !important;
+  font-weight: 500;
+  padding: 8px 16px !important;
+  margin: 0 4px;
+  border-radius: 6px;
+  transition: all 0.2s ease-in-out;
+}
+
+.navbar.custom-nav .navbar-nav .nav-link:hover,
+.navbar.custom-nav .navbar-nav .nav-link:focus {
+  color: var(--primary-color) !important;
+  transform: translateY(-0.0625rem);
+}
+
+.navbar.custom-nav .navbar-nav .nav-link.active {
+  color: var(--primary-color) !important;
+}
+
+
+.megamenu .dropdown-menu a.nav-link:hover,
+.megamenu .dropdown-menu a.nav-link:hover i  {
+  color: var(--primary-color) !important;
+}
+.megamenu .dropdown-menu .nav-item:hover{
+  background-color:  #fcf5f3;
+}
+
+/* navbar brand edit */
+.navbar.custom-nav .navbar-brand {
+    transition: color 0.1s ease;
+}
+
+.navbar.custom-nav .navbar-brand:hover {
+    color: var(--primary-color);
+}
+/* buttons edit */
+
+/* .navbar.custom-nav .btn {
+    transition: all 0.3s ease !important;
+} */
+
+.navbar.custom-nav .btn.text-body:hover {
+    color: var(--primary-color) !important;
+}
+
+.navbar.custom-nav .btn.btn2 {
+    transition: all 0.5s ease !important;
+    background-color: var(--primary-color) !important;
+    border: 1px solid var(--primary-color) !important;
+}
+
+.navbar.custom-nav .btn.btn2:hover {
+    box-shadow: 0px 10px 19px -3px rgba(255, 109, 11, 0.75) !important;
+}

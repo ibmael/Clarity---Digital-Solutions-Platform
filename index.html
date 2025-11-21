@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Clarity - Digital Solutions Platform</title>
+    <!-- google font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- fontawesome -->
+    <link rel="stylesheet" href="css/all.min.css" />
+
+    <!-- bootstrap css -->
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+    <!-- my css  -->
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+
+  <body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary position-fixed start-0 end-0 custom-nav">
+      <div class="container">
+        <a class="navbar-brand text-orange" href="#home">
+          <i class="fa-solid fa-cube"></i>
+          Clarity
+        </a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active text-body" aria-current="page" id="home" href="#home"
+                >Home</a
+              >
+            </li>
+
+            <!-- Mega Menu -->
+            <li class="nav-item dropdown megamenu">
+              <a
+                id="megamneu"
+                href="#"
+                data-bs-toggle="dropdown"
+                aria-haspopup="true"
+                aria-expanded="false"
+                class="nav-link dropdown-toggle font-weight-bold text-body"
+              >
+                Services
+              </a>
+
+              <div
+                aria-labelledby="megamneu"
+                class="dropdown-menu border border-1 rounded-5 "
+              >
+                <div class="container">
+                  <div class="row bg-white rounded-0 m-0 shadow-sm p-4">
+                    <!-- Column 1 -->
+                    <div class="col-lg-4 col-md-6 mb-4">
+                      <h6 class="fw-bold text-uppercase">
+                        Development
+                      </h6>
+                      <ul class="list-unstyled">
+                        <li class="nav-item mb-3">
+                          <a href="#" class="nav-link">
+                            <div class="d-flex align-items-center gap-3">
+                              <i
+                                class="fa-solid fa-code fa-2x text-primary"
+                              ></i>
+                              <div class="caption d-flex flex-column">
+                                <span class="fw-semibold">Web Development</span>
+                                <p class="mb-0 text-muted">
+                                  Custom web applications & websites
+                                </p>
+                              </div>
+                            </div>
+                          </a>
+                        </li>
+
+                        <li class="nav-item mb-3">
+                          <a href="#" class="nav-link">
+                            <div class="d-flex align-items-center gap-3">
+                              <i
+                                class="fa-solid fa-mobile fa-2x text-primary"
+                              ></i>
+                              <div class="caption d-flex flex-column">
+                                <span class="fw-semibold">Mobile Apps</span>
+                                <p class="mb-0 text-muted">
+                                  iOS & Android native apps
+                                </p>
+                              </div>
+                            </div>
+                          </a>
+                        </li>
+
+                        <li class="nav-item mb-3">
+                          <a href="#" class="nav-link">
+                            <div class="d-flex align-items-center gap-3">
+                              <i
+                                class="fa-solid fa-brush fa-2x text-primary"
+                              ></i>
+                              <div class="caption d-flex flex-column">
+                                <span class="fw-semibold">UI/UX Design</span>
+                                <p class="mb-0 text-muted">
+                                  User-centered design solutions
+                                </p>
+                              </div>
+                            </div>
+                          </a>
+                        </li>
+                      </ul>
+                    </div>
+
+                    <!-- Column 2 -->
+                    <div class="col-lg-4 col-md-6 mb-4">
+                      <h6 class="fw-bold text-uppercase">
+                        Infrastructure & AI
+                      </h6>
+                      <ul class="list-unstyled">
+                        <li class="nav-item mb-3">
+                          <a href="#" class="nav-link">
+                            <div class="d-flex align-items-center gap-3">
+                              <i
+                                class="fa-solid fa-cloud fa-2x text-primary"
+                              ></i>
+                              <div class="caption d-flex flex-column">
+                                <span class="fw-semibold">Cloud Solutions</span>
+                                <p class="mb-0 text-muted">
+                                  Scalable cloud infrastructure
+                                </p>
+                              </div>
+                            </div>
+                          </a>
+                        </li>
+                        <li class="nav-item mb-3">
+                          <a href="#" class="nav-link">
+                            <div class="d-flex align-items-center gap-3">
+                              <i
+                                class="fa-solid fa-brain fa-2x text-primary"
+                              ></i>
+                              <div class="caption d-flex flex-column">
+                                <span class="fw-semibold"
+                                  >AI & Machine Learning</span
+                                >
+                                <p class="mb-0 text-muted">
+                                  Intelligent automation solutions
+                                </p>
+                              </div>
+                            </div>
+                          </a>
+                        </li>
+                        <li class="nav-item mb-3">
+                          <a href="#" class="nav-link">
+                            <div class="d-flex align-items-center gap-3">
+                              <i
+                                class="fa-solid fa-database fa-2x text-primary"
+                              ></i>
+                              <div class="caption d-flex flex-column">
+                                <span class="fw-semibold">Data Solutions</span>
+                                <p class="mb-0 text-muted">
+                                  Database & analytics platforms
+                                </p>
+                              </div>
+                            </div>
+                          </a>
+                        </li>
+                      </ul>
+                    </div>
+
+                    <!-- Column 3 -->
+                    <div class="col-lg-4 col-md-6 mb-4">
+                      <h6 class="fw-bold text-uppercase">Marketing</h6>
+                      <ul class="list-unstyled">
+                        <li class="nav-item mb-3">
+                          <a href="#" class="nav-link">
+                            <div class="d-flex align-items-center gap-3">
+                              <i
+                                class="fa-solid fa-chart-simple fa-2x text-primary"
+                              ></i>
+                              <div class="caption d-flex flex-column">
+                                <span class="fw-semibold"
+                                  >Digital Marketing</span
+                                >
+                                <p class="mb-0 text-muted">
+                                  SEO, SEM & social media
+                                </p>
+                              </div>
+                            </div>
+                          </a>
+                        </li>
+                        <li class="nav-item mb-3">
+                          <a href="#" class="nav-link">
+                            <div class="d-flex align-items-center gap-3">
+                              <i
+                                class="fa-solid fa-bullhorn fa-2x text-primary"
+                              ></i>
+                              <div class="caption d-flex flex-column">
+                                <span class="fw-semibold"
+                                  >Content Strategy</span
+                                >
+                                <p class="mb-0 text-muted">
+                                  Engaging content creation
+                                </p>
+                              </div>
+                            </div>
+                          </a>
+                        </li>
+                        <div class="small-container bg-light-orange p-3 mt-4 border border-1 rounded">
+                          <h6 class="text-uppercase mb-2 fw-bold">Need help choosing?</h6>
+                          <p class="text-muted">
+                            Talk to our experts to find the perfect solution for
+                            your business.
+                          </p>
+                          <a class="text-decoration-none text-orange" href="#contact"
+                            >Contact us <i class="fa-solid fa-arrow-right"></i
+                          ></a>
+                        </div>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link text-body" href="#" id="technology">Technology</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link text-body" href="#" id="testimonials">Testimonials</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link text-body" href="#" id="faq">FAQ</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link text-body" href="#" id="contact">Contact</a>
+            </li>
+          </ul>
+
+          <form class="d-flex" role="search">
+            <button class="btn text-body me-2" type="submit">
+              Sign In
+            </button>
+            <button class="btn btn2 text-white rounded-pill py-2 px-4 bg-orange shadow-sm" type="submit">
+              Get Started
+            </button>
+          </form>
+        </div>
+      </div>
+    </nav>
+
+    <!-- bootstrap js -->
+    <script src="js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
